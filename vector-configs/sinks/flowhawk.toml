@@ -1,0 +1,7 @@
+[sinks.flowhawk]
+  type = "http"
+  inputs = ["log_json"]
+  uri = "${FLOWHAWK_URL:-https://api.flowhawk.dev}/v1/logs/fly"
+  encoding.codec = "json"
+  auth.strategy = "bearer"
+  auth.token = "${FLOWHAWK_INGEST_KEY}"

@@ -98,6 +98,15 @@ Set the secrets below associated with your desired log destination
 | `DATADOG_API_KEY` | API key for your Datadog account              |
 | `DATADOG_SITE`    | (optional) The Datadog site. ie: datadoghq.eu |
 
+### Flowhawk
+
+| Secret                | Description                                                        |
+| --------------------- | ------------------------------------------------------------------ |
+| `FLOWHAWK_INGEST_KEY` | Flowhawk ingest key (Settings > API keys, kind Services)           |
+| `FLOWHAWK_URL`        | (optional) Flowhawk API address (default `https://api.flowhawk.dev`) |
+
+See the [Flowhawk Fly.io guide](https://flowhawk.dev/integrations/fly-io-logs) for what arrives and how logs join traces.
+
 ### Highlight
 
 | Secret                 | Description          |
